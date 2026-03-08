@@ -1,0 +1,77 @@
+# Mythic (S) Weapons
+DCS Demonic_Chunkium_Sword Weapon S 100 DamageBoost ModifyStrengthEffect CriticalDamageBoost
+# Legendary (A) Weapons
+TNO Teju_Negu_Orb Weapon A 80 ModifyAllStatsEffect ModifyIntelligenceEffect -
+# Epic (B) Weapons
+BON Book_Of_Necromancy Weapon B 60 ModifyIntelligenceEffect ModifyDefenseEffect
+# Rare (C) Weapons
+GOS Glacier_Orb_Staff Weapon C 50 ModifyIntelligenceEffect - -
+# Uncommon (D) Weapons
+CRS Cragstone_Sword Weapon D 30 CriticalDamageBoost - -
+# Common (E) Weapons
+WOS Wooden_Greatsword Weapon E 20 - - -
+# Mythic (S) Head Armors
+HBA Bloodlust_Helmet Head S 100 ModifyDefenseEffect ModifyStrengthEffect CriticalRateBoost
+# Legendary (A) Head Armors
+HBK Bulwark_Helmet Head A 80 ModifyDefenseEffect ModifyStrengthEffect -
+# Epic (B) Head Armors
+HAD Adamantite_Helmet Head B 60 ModifyDefenseEffect - -
+# Rare (C) Head Armors
+HMI Mithril_Helmet Head C 50 DamageBoost - -
+# Uncommon (D) Head Armors
+HIR Iron_Helmet Head D 40 DamageBoost - -
+# Common (E) Head Armors
+HSA Simple_Helmet Head E 20 - - -
+# Mythic (S) Chest Armors
+CVA Voidguard_Chestplate Chest S 100 DamageBoost ModifyDefenseEffect CriticalDamageBoost
+# Legendary (A) Chest Armors
+COB Obamium_Chestplate Chest A 80 DamageBoost ModifyDefenseEffect -
+# Epic (B) Chest Armors
+CAD Adamantite_Chestplate Chest B 60 DamageBoost - -
+# Rare (C) Chest Armors
+CMI Mithril_Chestplate Chest C 50 DamageBoost ModifyDefenseEffect -
+# Uncommon (D) Chest Armors
+CWB Windchaser_Chestplate Chest D 40 - - -
+# Common (E) Chest Armors
+CWO Wooden_Chestplate Chest E 20 - - -
+# Mythic (S) Foot Armors
+FFA Frostwoven_Boots Foot S 100 CriticalRateBoost ModifyAllStatsEffect DamageBoost
+# Legendary (A) Foot Armors
+FCV Cryptveil_Boots Foot A 80 ModifyAllStatsEffect ModifyIntelligenceEffect -
+# Epic (B) Foot Armors
+FAD Adamantite_Boots Foot B 60 ModifyDefenseEffect ModifyAllStatsEffect -
+# Rare (C) Foot Armors
+FMI Mithril_Boots Foot C 50 ModifyDefenseEffect - -
+# Uncommon (D) Foot Armors
+FIR Iron_Boots Foot D 40 - - -
+# Common (E) Foot Armors
+FWO Wooden_Boots Foot E 20 - - -
+# Mythic (S) Pendants
+HPP Heartstone_Pendant Pendant S 0 ModifyDefenseEffect ModifyAllStatsEffect CriticalRateBoost
+# Legendary (A) Pendants
+FSB Frostbite_Signet Pendant A 0 ModifyAllStatsEffect ModifyAgilityEffect ModifyIntelligenceEffect
+# Epic (B) Pendants
+OPS Obamium_Pendant Pendant B 0 ModifyDefenseEffect ModifyAgilityEffect -
+# Rare (C) Pendants
+MNP Mithril_Necklace Pendant C 0 CriticalDamageBoost DamageBoost -
+# Uncommon (D) Pendants
+WNP Worn_Necklace Pendant D 0 ModifyDefenseEffect - -
+# Common (E) Pendants
+IRN Iron_Talisman Pendant E 0 DamageBoost - -
+# Mythic (S) Potions
+DUD Dude_Potion Potion S 0 HealthBoostEffect ModifyAllStatsEffect ManaBoostEffect
+# Legendary (A) Potions
+HEP Heaven_Potion Potion A 0 HealthBoostEffect ManaBoostEffect ModifyAgilityEffect
+# Epic (B) Potions
+LOL Loglol_Potion Potion B 0 HealthBoostEffect DamageBoost -
+WAW Wawaw_Potion Potion B 0 ManaBoostEffect ModifyIntelligenceEffect -
+# Rare (C) Potions
+MIP Mithril_Potion Potion C 0 ModifyAgilityEffect CriticalDamageBoost HealthBoostEffect
+CRY Cry_Potion Potion C 0 ModifyIntelligenceEffect CriticalRateBoost -
+# Uncommon (D) Potions
+WTF Waterfall_Potion Potion D 0 ModifyDefenseEffect ManaBoostEffect -
+DAM Dembro_Potion Potion D 0 ModifyAllStatsEffect - -
+# Common (E) Potions
+HEA Heal_Potion Potion E 0 HealthBoostEffect - -
+MAN Mana_Potion Potion E 0 ManaBoostEffect - -
+DMG Damage_Potion Potion E 0 DamageBoost - -

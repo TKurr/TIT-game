@@ -1,0 +1,13 @@
+AttributeEffect 
+//----------------- HealthBoostEffect -----------------
+//----------------- ManaBoostEffect -----------------
+//----------------- DamageBoost -----------------
+//----------------- CriticalRateBoost -----------------
+//----------------- CriticalDamageBoost ----------------- 
+
+StatsEffect
+//----------------- ModifyStrengthEffect -----------------
+//----------------- ModifyAgilityEffect -----------------
+//----------------- ModifyIntelligenceEffect -----------------
+//----------------- ModifyDefenseEffect -----------------
+//----------------- ModifyAllStatsEffect -----------------
